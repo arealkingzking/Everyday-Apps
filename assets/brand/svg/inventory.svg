@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72">
+  <clipPath id="c-inventory-rounded"><rect x="18" y="18" width="72" height="72" rx="16"/></clipPath>
+  <g clip-path="url(#c-inventory-rounded)">
+      <defs>
+        <linearGradient id="lg-inventory-rounded" x1="0" y1="0" x2="0.35" y2="1">
+          <stop offset="0" stop-color="#184561"/>
+          <stop offset=".62" stop-color="#0B1120"/>
+        </linearGradient>
+        <radialGradient id="rg-inventory-rounded" cx=".5" cy=".5" r=".5">
+          <stop offset="0" stop-color="#38BDF8" stop-opacity=".22"/>
+          <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <rect width="108" height="108" fill="url(#lg-inventory-rounded)"/>
+      <circle cx="54" cy="54" r="34" fill="url(#rg-inventory-rounded)"/>
+    
+      <path d="M54 30 L75 42 L54 54 L33 42 Z" fill="#38BDF8"/>
+      <path d="M54 30 L75 42 L75 66 L54 78 L33 66 L33 42 Z M33 42 L54 54 L75 42 M54 54 L54 78"
+            fill="none" stroke="#F8FAFC" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M43.5 36 L64.5 48" stroke="#0B1120" stroke-width="3" opacity=".55" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+</svg>

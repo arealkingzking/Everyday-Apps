@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72">
+  <clipPath id="c-estimates-rounded"><rect x="18" y="18" width="72" height="72" rx="16"/></clipPath>
+  <g clip-path="url(#c-estimates-rounded)">
+      <defs>
+        <linearGradient id="lg-estimates-rounded" x1="0" y1="0" x2="0.35" y2="1">
+          <stop offset="0" stop-color="#0E4348"/>
+          <stop offset=".62" stop-color="#0B1120"/>
+        </linearGradient>
+        <radialGradient id="rg-estimates-rounded" cx=".5" cy=".5" r=".5">
+          <stop offset="0" stop-color="#14B8A6" stop-opacity=".22"/>
+          <stop offset="1" stop-color="#14B8A6" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <rect width="108" height="108" fill="url(#lg-estimates-rounded)"/>
+      <circle cx="54" cy="54" r="34" fill="url(#rg-estimates-rounded)"/>
+    
+      <path d="M39 30 H61 L74 43 V76 a4 4 0 0 1 -4 4 H39 a4 4 0 0 1 -4 -4 V34 a4 4 0 0 1 4 -4 Z"
+            fill="none" stroke="#F8FAFC" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M61 30 V43 H74" fill="none" stroke="#F8FAFC" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M43 52 H60 M43 61 H66" stroke="#14B8A6" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M54 71 H66" stroke="#14B8A6" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+</svg>

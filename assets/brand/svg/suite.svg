@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72">
+  <clipPath id="c-suite-rounded"><rect x="18" y="18" width="72" height="72" rx="16"/></clipPath>
+  <g clip-path="url(#c-suite-rounded)">
+      <defs>
+        <linearGradient id="lg-suite-rounded" x1="0" y1="0" x2="0.35" y2="1">
+          <stop offset="0" stop-color="#184561"/>
+          <stop offset=".62" stop-color="#0B1120"/>
+        </linearGradient>
+        <radialGradient id="rg-suite-rounded" cx=".5" cy=".5" r=".5">
+          <stop offset="0" stop-color="#38BDF8" stop-opacity=".22"/>
+          <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <rect width="108" height="108" fill="url(#lg-suite-rounded)"/>
+      <circle cx="54" cy="54" r="34" fill="url(#rg-suite-rounded)"/>
+    <rect x="32" y="32" width="20" height="20" rx="6" fill="#38BDF8"/><rect x="56" y="32" width="20" height="20" rx="6" fill="#22C55E"/><rect x="32" y="56" width="20" height="20" rx="6" fill="#F59E0B"/><rect x="56" y="56" width="20" height="20" rx="6" fill="#8B5CF6"/></g>
+</svg>

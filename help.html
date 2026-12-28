@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Help &amp; Guides — Everyday Suite</title>
+  <meta name="description" content="Setup guides for Everyday Suite apps: Google Drive sync, website orders, AI assistants and a printable staff guide.">
+  <meta name="theme-color" content="#0B1120">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <meta property="og:title" content="Everyday Suite — Help &amp; Guides">
+  <meta property="og:image" content="https://arealkingzking.github.io/privacy-policy/assets/brand/png/og-image.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="./"><img src="assets/brand/svg/suite.svg" alt="" width="36" height="36">Everyday <small>SUITE</small></a>
+      <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav class="nav" id="nav">
+        <a href="./">Home</a>
+        <a href="./#apps-section">Apps</a>
+        <a href="help.html" aria-current="page">Help &amp; Guides</a>
+        <a href="brand.html">Brand Kit</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <div class="page-hero">
+      <span class="kicker">Help &amp; Guides</span>
+      <h1>Get set up in a few minutes.</h1>
+      <p>These guides work for every Everyday app. You'll find the same buttons under the <strong>Tools</strong> tab in each one.</p>
+      <div class="hero-actions no-print" style="margin-top:22px">
+        <button class="btn primary" data-print>🖨️ Print setup guide</button>
+        <a class="btn" href="#videos">▶ Watch videos</a>
+      </div>
+    </div>
+
+    <div class="help-layout">
+      <nav class="toc" aria-label="On this page">
+        <strong>On this page</strong>
+        <a href="#quick-start">Quick start</a>
+        <a href="#drive">Google Drive sync</a>
+        <a href="#hub">Main app &amp; helper apps</a>
+        <a href="#website">Website orders</a>
+        <a href="#ai">AI assistant setup</a>
+        <a href="#privacy-tip">Gemini privacy tip</a>
+        <a href="#videos">Video walkthroughs</a>
+        <a href="#faq">Common questions</a>
+      </nav>
+
+      <div>
+        <section class="help-section" id="quick-start">
+          <h2>Quick start</h2>
+          <p>No account or internet needed to get going.</p>
+          <ol class="steps">
+            <li><h3>Install and open the app</h3><p>Everything is saved on your device right away. You can use the app fully offline.</p></li>
+            <li><h3>Set up your business</h3><p>Go to <strong>Tools → Store / Business Setup</strong> and add your business name, tax rate and currency.</p></li>
+            <li><h3>Add your first items, clients or services</h3><p>Scan barcodes, type them in, or import a CSV from <strong>Tools → Import / Export</strong>.</p></li>
+          </ol>
+          <div class="callout ok"><p><strong>That's it.</strong> The steps below are optional. Use them if you want to sync between devices or apps.</p></div>
+        </section>
+
+        <section class="help-section" id="drive">
+          <h2>Google Drive sync (optional)</h2>
+          <p>Back up your data and share it between Everyday apps using your own Google Drive.</p>
+          <ol class="steps">
+            <li><h3>Open Tools → Local &amp; Cloud Sync</h3><p>Tap <strong>Connect Google Drive</strong> and choose your Google account.</p></li>
+            <li><h3>Allow access</h3><p>The app only asks to see files <em>it creates</em> plus your email address. It can't see the rest of your Drive.</p></li>
+            <li><h3>Sync</h3><p>An <code>EverydayApps</code> folder appears in your Drive. Every app you connect uses that same folder.</p></li>
+          </ol>
+          <details>
+            <summary>What's inside the EverydayApps folder?</summary>
+            <ul>
+              <li><code>inventory_master.json</code>: your main stock list (only the main app changes it)</li>
+              <li><code>Incoming_Orders/</code> and <code>Incoming_Events/</code>: new sales, builds and web orders waiting to be added</li>
+              <li><code>Processed_Events/</code>: finished updates, kept so nothing gets counted twice</li>
+              <li>One file per app, for example <code>pos_sales_log.json</code>, <code>assembly_recipes.json</code>, <code>bookings_schedule.json</code></li>
+              <li><code>AI_INSTRUCTIONS.md</code>: plain-English rules for AI assistants</li>
+            </ul>
+          </details>
+        </section>
+
+        <section class="help-section" id="hub">
+          <h2>Main app &amp; helper apps</h2>
+          <p>One device is the <strong>main app</strong> (usually Everyday Inventory). It keeps the master stock list. Other apps work as <strong>helpers</strong>: they read the stock list and send their changes to it.</p>
+          <div class="callout"><p>If you connect a second app and see <strong>"Inventory Hub Detected"</strong>, tap <strong>Switch to Companion</strong>. That app becomes a helper and won't overwrite your stock list.</p></div>
+          <div class="chips">
+            <span class="chip">Shop POS → sales take stock off</span>
+            <span class="chip">Assembly → builds use up parts</span>
+            <span class="chip">Refunds → stock goes back</span>
+            <span class="chip">Website orders → new orders</span>
+          </div>
+        </section>
+
+        <section class="help-section" id="website">
+          <h2>Website orders</h2>
+          <p>Send orders from your online store straight into your Everyday apps. They land in <code>EverydayApps/Incoming_Orders/</code> in your Drive.</p>
+          <ol class="steps">
+            <li><h3>Open Tools → Website Bridge</h3><p>Tap <strong>Connect</strong> and sign in with the same Google account you use for Drive sync.</p></li>
+            <li><h3>Pick your store</h3><p><strong>Shopify, WooCommerce or Wix:</strong> copy the webhook link into your store's notification settings.<br><strong>Your own website:</strong> copy the ready-made <code>sendEverydayOrder(...)</code> snippet into your checkout page.</p></li>
+            <li><h3>Place a test order</h3><p>Open your app and sync. The order should show up in the <strong>Orders</strong> tab.</p></li>
+          </ol>
+          <details>
+            <summary>Where do I paste the webhook in my store?</summary>
+            <ul>
+              <li><strong>Shopify:</strong> Settings → Notifications → Webhooks → Create webhook → <em>Order creation</em>, format JSON.</li>
+              <li><strong>WooCommerce:</strong> WooCommerce → Settings → Advanced → Webhooks → Add webhook → topic <em>Order created</em>.</li>
+              <li><strong>Wix:</strong> Use Wix Automations → "When an order is placed" → <em>Send HTTP request</em>.</li>
+            </ul>
+            <p class="muted">Store menus change from time to time. If a step looks different, check the video below.</p>
+          </details>
+        </section>
+
+        <section class="help-section" id="ai">
+          <h2>AI assistant setup (optional)</h2>
+          <p>Let Gemini, ChatGPT or Claude answer questions like <em>"What should I reorder this week?"</em> using your Everyday files. It's free and doesn't need any extra servers.</p>
+          <ol class="steps">
+            <li><h3>Sync to Google Drive</h3><p>This creates <code>EverydayApps/AI_INSTRUCTIONS.md</code> automatically.</p></li>
+            <li><h3>Connect Drive to your AI</h3><p>In Gemini, turn on Google Workspace (see the tip below). In ChatGPT or Claude, connect Google Drive.</p></li>
+            <li><h3>Create a Gem, Custom GPT or Claude Project</h3><p>Paste the prompt below as its instructions. You can also copy it in the app: <strong>Tools → Everyday Apps Connect → Copy AI Assistant Prompt</strong>.</p></li>
+          </ol>
+          <div class="prompt-box">
+            <button class="btn small" data-copy="ai-prompt">Copy prompt</button>
+<pre id="ai-prompt">You are my personal business assistant for my Everyday Suite Android apps (Everyday Inventory, Everyday Shop POS, Everyday Assembly, and Everyday Bookings).
+
+Whenever I ask about my business, stock, prices, sales, recipes, clients, or schedule:
+1. Check my Google Drive folder named "EverydayApps" using Google Workspace / Google Drive.
+2. Read "AI_INSTRUCTIONS.md" for the exact data rules, and read the live JSON files in "EverydayApps/":
+   - Inventory &amp; stock: "inventory_master.json"
+   - POS sales &amp; loyalty: "pos_sales_log.json" and "members_rewards.json"
+   - Recipes &amp; builds: "assembly_recipes.json"
+   - Appointments &amp; clients: "bookings_schedule.json" and "clients_crm.json"
+
+Strict Rules:
+- READ-ONLY ON DRIVE: NEVER edit, overwrite, or upload replacement copies of "inventory_master.json" or any sidecar file directly.
+- Always answer in plain, friendly business language (no raw JSON or tech jargon unless I ask).
+- Only report numbers directly from my Drive files — never guess stock, thresholds, or prices.
+- When I ask to create 1 or more actions (an order, inbound stock, warehouse task, or booking):
+  1. Check current stock or schedule first and flag any low stock or time overlaps.
+  2. Recap what you're about to submit in 1 short bullet list and ask "Want me to send this?" (no special commands needed).
+  3. Only submit once I confirm — if you cannot send HTTP POST webhooks directly, give me ONE clickable Everyday 1-Tap Bridge Link (/quick-order or /quick-booking) following Section 4 of "AI_INSTRUCTIONS.md" (never include any webhook ID or secret), or generate a ready-to-import JSON file for the app's Import Order JSON button.
+  4. Stay in scope: when I say "tasks", "notifications", "alerts", "orders", "schedule", or "clients", I mean ONLY the Everyday files in EverydayApps/ on Google Drive — never check my phone notifications, Gmail, Google Tasks, or Google Calendar unless I explicitly ask.</pre>
+          </div>
+          <div class="callout ok" style="margin-top:16px"><p><strong>Safe by design:</strong> the AI can only <em>read</em> your files. Any new order or booking needs you to tap <strong>Confirm &amp; Send</strong> first.</p></div>
+        </section>
+
+        <section class="help-section" id="privacy-tip">
+          <h2>Gemini privacy tip</h2>
+          <div class="card">
+            <p style="margin-top:0">Gemini needs <strong>Google Workspace</strong> turned on to read your Drive:</p>
+            <p><strong>Settings → Personal intelligence → Connected apps → Google Workspace</strong><br><span class="muted">(or <strong>Customize → Connected apps → Google Workspace</strong>)</span></p>
+            <p style="margin-bottom:0">For extra peace of mind, change <strong>Write / delete</strong> actions for apps like Gmail from <strong>Allow</strong> to <strong>Ask every time</strong>. Google Drive stays connected.</p>
+          </div>
+        </section>
+
+        <section class="help-section" id="videos">
+          <h2>Video walkthroughs</h2>
+          <p>Short videos for each step. <span class="muted">(Videos coming soon.)</span></p>
+          <div class="video-grid">
+            <div class="video"><div><div class="play">▶</div>60-second tour</div></div>
+            <div class="video"><div><div class="play">▶</div>Connect Google Drive</div></div>
+            <div class="video"><div><div class="play">▶</div>Main app &amp; helper apps</div></div>
+            <div class="video"><div><div class="play">▶</div>Shopify / WooCommerce / Wix orders</div></div>
+            <div class="video"><div><div class="play">▶</div>Set up a Gemini Gem</div></div>
+            <div class="video"><div><div class="play">▶</div>ChatGPT &amp; Claude setup</div></div>
+          </div>
+          <!-- To add a video, replace a placeholder's inner content with:
+               <iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID" title="..." allowfullscreen></iframe> -->
+        </section>
+
+        <section class="help-section" id="faq">
+          <h2>Common questions</h2>
+          <details><summary>Do I need internet or a subscription?</summary><p>No. Every app works fully offline. Drive sync, website orders and AI are all optional.</p></details>
+          <details><summary>Can the developer see my business data?</summary><p>No. Your data stays on your device and, if you turn on sync, in your own Google Drive. See the <a href="privacy.html">Privacy Policy</a>.</p></details>
+          <details><summary>A sale was counted twice. What happened?</summary><p>Each update has its own ID and is moved to <code>Processed_Events/</code> once it's added, so repeats are skipped. Check that only <strong>one</strong> device is set as the main app.</p></details>
+          <details><summary>How do I stop syncing?</summary><p>Tap <strong>Disconnect</strong> in Tools → Local &amp; Cloud Sync, or remove access from your Google Account security settings at any time.</p></details>
+          <details><summary>The AI is checking my Gmail or phone notifications.</summary><p>Paste the prompt above again. It tells the AI that "tasks", "orders" and "alerts" only mean your Everyday files.</p></details>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© <span id="year">2026</span> Everyday Suite</span>
+      <nav>
+        <a href="./">Home</a>
+        <a href="brand.html">Brand Kit</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

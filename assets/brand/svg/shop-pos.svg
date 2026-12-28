@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72">
+  <clipPath id="c-shop-pos-rounded"><rect x="18" y="18" width="72" height="72" rx="16"/></clipPath>
+  <g clip-path="url(#c-shop-pos-rounded)">
+      <defs>
+        <linearGradient id="lg-shop-pos-rounded" x1="0" y1="0" x2="0.35" y2="1">
+          <stop offset="0" stop-color="#124733"/>
+          <stop offset=".62" stop-color="#0B1120"/>
+        </linearGradient>
+        <radialGradient id="rg-shop-pos-rounded" cx=".5" cy=".5" r=".5">
+          <stop offset="0" stop-color="#22C55E" stop-opacity=".22"/>
+          <stop offset="1" stop-color="#22C55E" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <rect width="108" height="108" fill="url(#lg-shop-pos-rounded)"/>
+      <circle cx="54" cy="54" r="34" fill="url(#rg-shop-pos-rounded)"/>
+    
+      <path d="M43 49 V41 a11 11 0 0 1 22 0 V49" fill="none" stroke="#22C55E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M33.5 46 H74.5 L77 75 a4.5 4.5 0 0 1 -4.5 5 H35.5 a4.5 4.5 0 0 1 -4.5 -5 Z"
+            fill="none" stroke="#F8FAFC" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="43" cy="49" r="3" fill="#22C55E"/><circle cx="65" cy="49" r="3" fill="#22C55E"/>
+    </g>
+</svg>

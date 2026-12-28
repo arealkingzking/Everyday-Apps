@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72">
+  <clipPath id="c-rewards-rounded"><rect x="18" y="18" width="72" height="72" rx="16"/></clipPath>
+  <g clip-path="url(#c-rewards-rounded)">
+      <defs>
+        <linearGradient id="lg-rewards-rounded" x1="0" y1="0" x2="0.35" y2="1">
+          <stop offset="0" stop-color="#511F33"/>
+          <stop offset=".62" stop-color="#0B1120"/>
+        </linearGradient>
+        <radialGradient id="rg-rewards-rounded" cx=".5" cy=".5" r=".5">
+          <stop offset="0" stop-color="#F43F5E" stop-opacity=".22"/>
+          <stop offset="1" stop-color="#F43F5E" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <rect width="108" height="108" fill="url(#lg-rewards-rounded)"/>
+      <circle cx="54" cy="54" r="34" fill="url(#rg-rewards-rounded)"/>
+    
+      <path d="M46 60 L40 80 L47.5 77 L51.5 83.5 L55 66" fill="none" stroke="#F8FAFC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M62 60 L68 80 L60.5 77 L56.5 83.5 L53 66" fill="none" stroke="#F8FAFC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="54" cy="46" r="17" fill="#0B1120" stroke="#F8FAFC" stroke-width="4.5"/>
+      <path d="M54.00 36.50 L56.59 42.94 L63.51 43.41 L58.18 47.86 L59.88 54.59 L54.00 50.90 L48.12 54.59 L49.82 47.86 L44.49 43.41 L51.41 42.94 Z" fill="#F43F5E" stroke="#F43F5E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+</svg>

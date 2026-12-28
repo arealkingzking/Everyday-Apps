@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72">
+  <clipPath id="c-bookings-rounded"><rect x="18" y="18" width="72" height="72" rx="16"/></clipPath>
+  <g clip-path="url(#c-bookings-rounded)">
+      <defs>
+        <linearGradient id="lg-bookings-rounded" x1="0" y1="0" x2="0.35" y2="1">
+          <stop offset="0" stop-color="#312860"/>
+          <stop offset=".62" stop-color="#0B1120"/>
+        </linearGradient>
+        <radialGradient id="rg-bookings-rounded" cx=".5" cy=".5" r=".5">
+          <stop offset="0" stop-color="#8B5CF6" stop-opacity=".22"/>
+          <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <rect width="108" height="108" fill="url(#lg-bookings-rounded)"/>
+      <circle cx="54" cy="54" r="34" fill="url(#rg-bookings-rounded)"/>
+    
+      <rect x="31" y="36" width="46" height="43" rx="7" fill="none" stroke="#F8FAFC" stroke-width="4.5"/>
+      <path d="M31 48 H77" stroke="#F8FAFC" stroke-width="4.5"/>
+      <path d="M43 30 V40 M65 30 V40" stroke="#F8FAFC" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M43 63 L50.5 70 L65.5 56" fill="none" stroke="#8B5CF6" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+</svg>
