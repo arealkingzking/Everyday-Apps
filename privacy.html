@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — Everyday Suite</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; background: #0f172a; color: #e2e8f0; margin: 0; padding: 32px 16px; line-height: 1.65; }
+    .wrap { max-width: 820px; margin: 0 auto; background: #1e293b; border: 1px solid #334155; border-radius: 14px; padding: 32px; }
+    h1 { color: #38bdf8; margin-top: 0; }
+    h2 { color: #f8fafc; margin-top: 28px; font-size: 1.15rem; }
+    a { color: #38bdf8; }
+    .muted { color: #94a3b8; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Privacy Policy — Everyday Suite</h1>
+    <p class="muted">Effective Date: December 27, 2026 • Applies to Everyday Inventory-Stock &amp; OCR, Everyday Shop POS, Everyday Assembly, and Everyday Bookings.</p>
+
+    <h2>1. Information We Collect and How It Is Used</h2>
+    <p>We design the Apps to operate offline-first and process only the minimum information required to provide inventory, point-of-sale, assembly, booking, barcode scanning, and optical character recognition (OCR) features:</p>
+    <ul>
+      <li><strong>Camera, Photos, and Documents:</strong> Camera access is used solely on-device to scan barcodes/QR codes or photograph receipts and product labels. Saved images/PDFs use Android's system Photo Picker and document picker. Images are processed locally on-device using Google ML Kit and are never uploaded to our servers; temporary receipt OCR captures are discarded immediately after text extraction.</li>
+      <li><strong>Inventory &amp; Business Data:</strong> Product names, SKUs, quantities, UPC/barcode numbers, warehouse layouts, orders, sales, assembly recipes, bookings, client details, and local operator profiles are stored locally on your device. We do not access, sell, rent, or monetize your data.</li>
+      <li><strong>Optional Google Drive Sync:</strong> When connected, the Apps request only <code>drive.file</code> (access only to files/folders created by the Apps in your own <code>EverydayApps/</code> folder) and <code>userinfo.email</code> (to display the connected Google account).</li>
+      <li><strong>Optional Local Wi-Fi, Shop Hub &amp; Website Order Bridge:</strong> Local Wi-Fi features (PC Web View and Shop Hub) run strictly on your local network. If you enable the optional Website Order Bridge, incoming webhook payloads are forwarded statelessly to your own <code>EverydayApps/Incoming_Orders/</code> folder in Google Drive with zero retention. Any user-configured Supabase, PocketBase, or backup server transmits only to your configured endpoint over HTTPS.</li>
+      <li><strong>Optional Cloud AI:</strong> If you manually enable Gemini Cloud AI Mode in the Receipt Importer, only the extracted receipt text (not images) is sent to Google's Gemini API for parsing.</li>
+      <li><strong>No Analytics or Advertising:</strong> The Apps contain no ad networks, behavioral analytics, or third-party crash trackers.</li>
+    </ul>
+
+    <h2>2. Third-Party Services</h2>
+    <p>The Apps use trusted third-party tools solely for core features: Google Play Services, Google ML Kit, Google Drive API (when connected), and Google Gemini API (only when explicitly enabled).</p>
+
+    <h2>3. Data Retention and Deletion</h2>
+    <p>Your data is stored locally on your device (with Android cloud auto-backup disabled). Clearing app storage or uninstalling deletes all local data. Any copies synced to your Google Drive or external server remain under your direct control, and you can revoke Drive access anytime in your Google Account settings.</p>
+
+    <h2>4. Data Security &amp; Children's Privacy</h2>
+    <p>We enforce HTTPS for public sync URLs you configure, and encourage keeping your device locked and updated. These Apps are not directed toward children under 13, and we do not knowingly collect personal information from children.</p>
+
+    <h2>5. Changes &amp; Contact Us</h2>
+    <p>We may update this Privacy Policy from time to time by posting changes here with an updated effective date.<br />Developer: Jason.W<br />Email: <a href="mailto:arealkingzking@gmail.com">arealkingzking@gmail.com</a></p>
+  </div>
+</body>
+</html>
